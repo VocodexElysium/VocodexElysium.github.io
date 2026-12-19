@@ -2,7 +2,8 @@
 
 /* ---------- Text and links ---------- */
 
-a {
+a,
+button.toggle {
   color: #1772d0;
   text-decoration: none;
 }
@@ -13,7 +14,9 @@ a.black {
 }
 
 a:focus,
-a:hover {
+a:hover,
+button.toggle:focus,
+button.toggle:hover {
   color: rgb(180, 16, 44);
   text-decoration: none;
 }
@@ -36,6 +39,22 @@ heading {
 name {
   font-family: 'Lato', Verdana, Helvetica, sans-serif;
   font-size: 32px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+table.page {
+  width: 100%;
+  max-width: 960px;
+  table-layout: fixed;
+  overflow-wrap: anywhere;
 }
 
 /* Dates and labels line up with the first line of their entry. */
@@ -61,7 +80,6 @@ div.topbar {
   position: sticky;
   top: 0;
   z-index: 10;
-  min-width: 976px;
   margin: -8px -8px 16px -8px;
   background-color: rgba(255, 255, 255, 0.95);
   -webkit-backdrop-filter: saturate(1.4) blur(10px);
@@ -71,16 +89,24 @@ div.topbar {
 
 div.topbar div.inner {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  width: 936px;
-  height: 52px;
+  width: calc(100% - 40px);
+  max-width: 936px;
+  min-height: 52px;
   margin: 0 auto;
 }
 
-div.topbar div.left {
+div.topbar div.left,
+div.topbar nav {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
+}
+
+div.topbar nav {
+  column-gap: 22px;
 }
 
 div.topbar a.home {
@@ -98,20 +124,13 @@ div.topbar a.home img {
 
 /* A thin divider separates the name from the page links. */
 div.topbar nav.pages {
-  display: flex;
-  align-items: center;
-  height: 18px;
+  min-height: 18px;
   margin-left: 20px;
   padding-left: 20px;
   border-left: 1px solid #dcdcdc;
 }
 
-div.topbar nav.pages a:first-child {
-  margin-left: 0;
-}
-
 div.topbar nav a {
-  margin-left: 22px;
   font-size: 15px;
   color: #666666;
 }
@@ -123,7 +142,7 @@ div.topbar nav a.on {
 
 /* Section headings stay clear of the top bar when jumped to. */
 table[id] {
-  scroll-margin-top: 60px;
+  scroll-margin-top: var(--section-offset, 60px);
 }
 
 /* ---------- Profile (Main page) ---------- */
@@ -132,10 +151,15 @@ table[id] {
 img.photo {
   border-radius: 10px;
   object-fit: cover;
+  max-width: 100%;
+  height: var(--photo-height, 243px);
 }
 
 /* Caption line with the meaning of each flag. */
 p.flagline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 12px;
   margin-top: -4px;
   color: #555555;
 }
@@ -174,8 +198,23 @@ p.links a:focus svg {
 
 /* ---------- Projects (Researcher page) ---------- */
 
+.citation-note {
+  margin-left: 12px;
+  font-size: 14px;
+  color: #555;
+}
+
+.citation-note a {
+  font-size: inherit;
+}
+
+.citation-note time {
+  white-space: nowrap;
+}
+
 /* The row of badges under each project title, like the badges under a GitHub README title. */
 img.badge {
+  max-width: 100%;
   height: 20px;
   margin: 3px 0;
   vertical-align: -4px;
@@ -226,12 +265,17 @@ span.authors.collapsed .short {
   display: inline;
 }
 
-a.toggle {
+button.toggle {
   display: none;
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
   font-size: 14px;
+  cursor: pointer;
 }
 
-span.authors.collapsible a.toggle {
+span.authors.collapsible button.toggle {
   display: inline;
 }
 
@@ -240,16 +284,146 @@ span.authors.collapsible a.toggle {
 .footer {
   font-family: 'Lato', Verdana, Helvetica, sans-serif;
   font-size: 14px;
-  opacity: 0.75;
-  color: #777;
+  color: #666;
 }
 
 .footer a {
-  color: #777;
+  color: inherit;
   font-size: 14px;
+  text-decoration: underline;
 }
 
 /* The visitor counter shows itself once its numbers have loaded. */
 #busuanzi_container_site_pv {
   display: none;
+}
+
+/* Narrow windows and zoomed pages */
+@media (max-width: 975px) {
+  img.photo {
+    height: auto;
+  }
+}
+
+@media (max-width: 800px) {
+  div.topbar div.inner {
+    width: calc(100% - 32px);
+    min-height: 0;
+  }
+
+  div.topbar div.left,
+  div.topbar nav.sections {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  div.topbar nav {
+    column-gap: min(3vw, 22px);
+  }
+
+  div.topbar nav.pages {
+    margin-left: 0;
+    padding-left: 0;
+    border-left: 0;
+  }
+
+  div.topbar nav.sections {
+    border-top: 1px solid #e6e8eb;
+  }
+
+  div.topbar a {
+    padding: 11px 0;
+  }
+
+  table[id] {
+    scroll-margin-top: var(--section-offset, 96px);
+  }
+}
+
+@media (max-width: 680px) {
+  .citation-note {
+    display: block;
+    margin: 4px 0 0;
+    text-wrap: balance;
+  }
+
+  /* Put each date or organization above its entry. */
+  table.page,
+  .page table,
+  .page tbody,
+  .page tr,
+  .page td {
+    display: block;
+    box-sizing: border-box;
+    float: none;
+  }
+
+  .page colgroup {
+    display: none;
+  }
+
+  .page td:first-child:not(:only-child) {
+    padding-bottom: 0;
+  }
+
+  .page td + td {
+    padding-top: 4px;
+  }
+
+  .intro td,
+  .intro p {
+    text-align: center;
+    text-wrap: balance;
+  }
+
+  .intro .here {
+    white-space: nowrap;
+  }
+
+  p.flagline {
+    justify-content: center;
+  }
+
+  img.photo {
+    width: min(38vw, 160px);
+  }
+
+  name {
+    font-size: clamp(24px, 7vw, 32px);
+  }
+
+  p.links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px 18px;
+  }
+
+  p.links br {
+    display: none;
+  }
+
+  p.links a {
+    margin-right: 0;
+  }
+}
+
+@media (max-width: 500px) {
+  .intro .separator {
+    display: none;
+  }
+
+  .intro .separator + span {
+    display: block;
+  }
+}
+
+@media (max-width: 375px) {
+  div.topbar nav {
+    column-gap: 6px;
+  }
+
+  div.topbar nav a {
+    font-size: 14px;
+  }
 }

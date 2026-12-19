@@ -12,7 +12,7 @@
 
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Yicheng Gu | Researcher</title>
   <link rel="icon" type="image/png" href="images/music.ico">
   <link rel="canonical" href="https://www.yichenggu.com/researcher">
@@ -61,21 +61,22 @@
   </div>
   <!-- Top Bar End -->
 
-  <table width="960" border="0" align="center" cellspacing="0" cellpadding="0">
+  <h1 class="visually-hidden">Researcher</h1>
+  <table class="page" border="0" align="center" cellspacing="0" cellpadding="0">
     <tr>
       <td>
         <!-- Publications Begin -->
         <table id="publications" width="100%" align="center" border="0" cellspacing="0" cellpadding="12">
           <tr>
             <td>
-              <heading>Publications</heading>
+              <heading role="heading" aria-level="2">Publications</heading>
             </td>
           </tr>
         </table>
         <table width="100%" align="center" border="0" cellpadding="12" style="table-layout:fixed;">
           <tr>
             <td>
-              <subheading>Journal Articles</subheading>
+              <subheading role="heading" aria-level="3">Journal Articles</subheading>
             </td>
           </tr>
           <tr>
@@ -136,13 +137,13 @@
                 <span class="short">Haorui He*, Zengqiang Shang*, Chaoren Wang*, Xuyuan Li*, <span
                   class="underline">Yicheng Gu</span>, …, <a class="black" href="https://drwuz.com/">Zhizheng Wu</a> (*:
                   Equal Contribution)</span>
-                <span class="full">
+                <span class="full" id="emilia-journal-authors">
               Haorui He*, Zengqiang Shang*, Chaoren Wang*, Xuyuan Li*, <span class="underline">Yicheng Gu</span>,
               Hua Hua, Liwei Liu, Chen Yang, Jiaqi Li, Peiyang Shi, Yuancheng Wang, <a class="black"
                 href="https://chenkai.site/">Kai Chen</a>, Pengyuan Zhang, <a class="black"
                 href="https://drwuz.com/">Zhizheng Wu</a> (*: Equal Contribution)
                 </span>
-                <a href="#" class="toggle">[+8 more]</a>
+                <button type="button" class="toggle" aria-controls="emilia-journal-authors">[+8 more]</button>
               </span>
               <br>
               <i>IEEE Transactions on Audio, Speech and Language Processing</i>
@@ -183,7 +184,40 @@
           </tr>
           <tr>
             <td>
-              <subheading>Conference and Workshop Papers</subheading>
+              <subheading role="heading" aria-level="3">Conference and Workshop Papers</subheading>
+            </td>
+          </tr>
+          <tr>
+            <td valign="center">
+              <span class="tag">ICLR 2027</span>&nbsp;&nbsp;
+              <papertitle>YuE2: Unifying Symbolic and Audio Music Generation at Frontier Quality
+              </papertitle>
+              <br>
+              <span class="authors">
+                <span class="short">Ruibin Yuan*, Jiahao Pan*, Junyan Jiang*, …, <span class="underline">Yicheng
+                  Gu</span>, …, Yike Guo (*: Equal Contribution)</span>
+                <span class="full" id="yue2-authors">
+              Ruibin Yuan*, Jiahao Pan*, Junyan Jiang*, Zhiyue Wu*, Ziya Zhou*, Jiankai Sun*, Yizhi Li*, Ge Zhang*,
+              <span class="underline">Yicheng Gu</span>, Zeyue Tian, Junyu Dai, Hanfeng Lin, Kai Li, Shangda Wu,
+              Xuanjie Liu, Jiaming Wang, Zihan Liu, Yue Wang, Yinghao Ma, Hanzhi Yin, Kangrui Chen, Xinyue Zhang,
+              Ziyang Ma, Mengqi Liao, Hejia Zhao, Guowei Huang, Chao Yan, Lei Ke, Jianwei Yu, Bei Liu, Joe Guo, <a
+                class="black" href="https://scholar.google.com/citations?user=KNqxVT0AAAAJ&hl=zh-CN">Liumeng Xue</a>,
+              Gus Xia, Wei Xue, Yike Guo (*: Equal Contribution)
+                </span>
+                <button type="button" class="toggle" aria-controls="yue2-authors">[+30 more]</button>
+              </span>
+              <br>
+              <i>International Conference on Learning Representations 2027</i>
+              <br>
+              <a href="https://arxiv.org/abs/2609.33757">Preprint</a> /
+              <a href="https://github.com/multimodal-art-projection/YuE">Code</a> /
+              <a href="https://map-yue2.github.io/">Demo</a> /
+              <a href="https://huggingface.co/m-a-p/YuE2-3B">Hugging Face</a>
+              <br>
+              <span class="tldr">TL;DR: We propose a frontier-quality song generator that writes a symbolic score before
+                rendering
+                audio.
+              </span>
             </td>
           </tr>
           <tr>
@@ -224,7 +258,7 @@
                   <span class="underline">Yicheng Gu</span>*, <a class="black"
                   href="https://scholar.google.com/citations?user=60uamz4AAAAJ&hl=en&oi=sra">Yuancheng Wang</a>*, Jiaqi
                   Li*, …, <a class="black" href="https://drwuz.com/">Zhizheng Wu</a> (*: Equal Contribution)</span>
-                <span class="full">
+                <span class="full" id="amphion-authors">
               <a class="black" href="https://www.zhangxueyao.com/">Xueyao Zhang</a>*, <a class="black"
                 href="https://scholar.google.com/citations?user=KNqxVT0AAAAJ&hl=zh-CN">Liumeng Xue</a>*, <span
                 class="underline">Yicheng Gu</span>*, <a class="black"
@@ -237,7 +271,7 @@
                 href="https://drwuz.com/">Zhizheng
                 Wu</a> (*: Equal Contribution)
                 </span>
-                <a href="#" class="toggle">[+13 more]</a>
+                <button type="button" class="toggle" aria-controls="amphion-authors">[+13 more]</button>
               </span>
               <br>
               <i>IEEE Spoken Language Technology Workshop 2024</i>
@@ -261,13 +295,13 @@
                 <span class="short">Haorui He*, Zengqiang Shang*, Chaoren Wang*, Xuyuan Li*, <span
                   class="underline">Yicheng Gu</span>, …, <a class="black" href="https://drwuz.com/">Zhizheng Wu</a> (*:
                   Equal Contribution)</span>
-                <span class="full">
+                <span class="full" id="emilia-conference-authors">
               Haorui He*, Zengqiang Shang*, Chaoren Wang*, Xuyuan Li*, <span class="underline">Yicheng Gu</span>,
               Hua Hua, Liwei Liu, Chen Yang, Jiaqi Li, Peiyang Shi, Yuancheng Wang, <a class="black"
                 href="https://chenkai.site/">Kai Chen</a>, Pengyuan Zhang, <a class="black"
                 href="https://drwuz.com/">Zhizheng Wu</a> (*: Equal Contribution)
                 </span>
-                <a href="#" class="toggle">[+8 more]</a>
+                <button type="button" class="toggle" aria-controls="emilia-conference-authors">[+8 more]</button>
               </span>
               <br>
               <i>IEEE Spoken Language Technology Workshop 2024</i>
@@ -385,12 +419,12 @@
           </tr>
           <tr>
             <td>
-              <subheading>Preprints</subheading>
+              <subheading role="heading" aria-level="3">Preprints</subheading>
             </td>
           </tr>
           <tr>
             <td valign="center">
-              <span class="tag">Submitted</span>&nbsp;&nbsp;
+              <span class="tag">Under Review</span>&nbsp;&nbsp;
               <papertitle>Frequency-Aware Self-Supervised Music Representation Learning
               </papertitle>
               <br>
@@ -410,38 +444,7 @@
           </tr>
           <tr>
             <td valign="center">
-              <span class="tag">Submitted</span>&nbsp;&nbsp;
-              <papertitle>YuE2: Unifying Symbolic and Audio Music Generation at Frontier Quality
-              </papertitle>
-              <br>
-              <span class="authors">
-                <span class="short">Ruibin Yuan*, Jiahao Pan*, Junyan Jiang*, …, <span class="underline">Yicheng
-                  Gu</span>, …, Yike Guo (*: Equal Contribution)</span>
-                <span class="full">
-              Ruibin Yuan*, Jiahao Pan*, Junyan Jiang*, Zhiyue Wu*, Ziya Zhou*, Jiankai Sun*, Yizhi Li*, Ge Zhang*,
-              <span class="underline">Yicheng Gu</span>, Zeyue Tian, Junyu Dai, Hanfeng Lin, Kai Li, Shangda Wu,
-              Xuanjie Liu, Jiaming Wang, Zihan Liu, Yue Wang, Yinghao Ma, Hanzhi Yin, Kangrui Chen, Xinyue Zhang,
-              Ziyang Ma, Mengqi Liao, Hejia Zhao, Guowei Huang, Chao Yan, Lei Ke, Jianwei Yu, Bei Liu, Joe Guo, <a
-                class="black" href="https://scholar.google.com/citations?user=KNqxVT0AAAAJ&hl=zh-CN">Liumeng Xue</a>,
-              Gus Xia, Wei Xue, Yike Guo (*: Equal Contribution)
-                </span>
-                <a href="#" class="toggle">[+30 more]</a>
-              </span>
-              <br>
-              <a href="https://arxiv.org/abs/2609.33757">Preprint</a> /
-              <a href="https://github.com/multimodal-art-projection/YuE">Code</a> /
-              <a href="https://map-yue2.github.io/">Demo</a> /
-              <a href="https://huggingface.co/m-a-p/YuE2-3B">Hugging Face</a>
-              <br>
-              <span class="tldr">TL;DR: We propose a frontier-quality song generator that writes a symbolic score before
-                rendering
-                audio.
-              </span>
-            </td>
-          </tr>
-          <tr>
-            <td valign="center">
-              <span class="tag">Submitted</span>&nbsp;&nbsp;
+              <span class="tag">Under Review</span>&nbsp;&nbsp;
               <papertitle>MIDIBack: Harmony-Aware Singing Pitch Correction via Joint Vocal-Accompaniment Symbolic
                 Modeling
               </papertitle>
@@ -501,7 +504,12 @@
         <table id="projects" width="100%" align="center" border="0" cellspacing="0" cellpadding="12">
           <tr>
             <td>
-              <heading>Projects</heading>
+              <heading role="heading" aria-level="2">Projects</heading>
+              <small class="citation-note">
+                <a href="https://scholar.google.com/citations?user=REtoPf8AAAAJ&amp;hl=en">Google Scholar</a>
+                citations <span id="citation-check"
+                  data-source="https://raw.githubusercontent.com/VocodexElysium/VocodexElysium.github.io/scholar-stats/citations.json">may be out of date</span>
+              </small>
             </td>
           </tr>
         </table>
@@ -522,7 +530,7 @@
                 <img class="badge" alt="Reached #3 among datasets and #7 among models on Hugging Face trending"
                   src="https://img.shields.io/badge/HF%20Trending-%233%20in%20datasets%20%C2%B7%20%237%20in%20models-AD862A?labelColor=846419&logo=huggingface&logoColor=F5CB3D"></a>
               <a href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=REtoPf8AAAAJ&citation_for_view=REtoPf8AAAAJ:d1gkVwhDpl0C">
-                <img class="badge" alt="Amphion citations on Google Scholar"
+                <img class="badge" data-citation="amphion" loading="lazy" alt="Amphion citations on Google Scholar"
                   src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FVocodexElysium%2FVocodexElysium.github.io%2Fscholar-stats%2Fcitations.json&query=%24.amphion&label=Citations&color=AF5266&labelColor=8A3A4D&logo=googlescholar&logoColor=white"></a>
               <a href="https://www.jiqizhixin.com/articles/2023-12-20-7">
                 <img class="badge" alt="Press coverage: Synced"
@@ -552,7 +560,7 @@
                 <img class="badge" alt="Reached #3 overall and #1 in text-to-audio on Hugging Face trending"
                   src="https://img.shields.io/badge/HF%20Trending-%233%20overall%20%C2%B7%20%231%20in%20text--to--audio-AD862A?labelColor=846419&logo=huggingface&logoColor=F5CB3D"></a>
               <a href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=REtoPf8AAAAJ&citation_for_view=REtoPf8AAAAJ:YOwf2qJgpHMC">
-                <img class="badge" alt="YuE2 citations on Google Scholar"
+                <img class="badge" data-citation="yue2" loading="lazy" alt="YuE2 citations on Google Scholar"
                   src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FVocodexElysium%2FVocodexElysium.github.io%2Fscholar-stats%2Fcitations.json&query=%24.yue2&label=Citations&color=AF5266&labelColor=8A3A4D&logo=googlescholar&logoColor=white"></a>
               <a href="https://gigazine.net/gsc_news/en/20260911-yue2-music-generation-ai/">
                 <img class="badge" alt="Press coverage: GIGAZINE"
@@ -579,7 +587,7 @@
                 <img class="badge" alt="Likes of the FoleyCrafter demo on Hugging Face"
                   src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fspaces%2Fymzhang319%2FFoleyCrafter&query=%24.likes&label=HF%20Demo&suffix=%20likes&color=AD862A&labelColor=846419&logo=huggingface&logoColor=F5CB3D"></a>
               <a href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=REtoPf8AAAAJ&citation_for_view=REtoPf8AAAAJ:qjMakFHDy7sC">
-                <img class="badge" alt="FoleyCrafter citations on Google Scholar"
+                <img class="badge" data-citation="foleycrafter" loading="lazy" alt="FoleyCrafter citations on Google Scholar"
                   src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FVocodexElysium%2FVocodexElysium.github.io%2Fscholar-stats%2Fcitations.json&query=%24.foleycrafter&label=Citations&color=AF5266&labelColor=8A3A4D&logo=googlescholar&logoColor=white"></a>
               <br>
               <span class="tldr">TL;DR: I co-developed its video-to-audio model with audio-visual synchronization and
@@ -594,7 +602,7 @@
         <table id="experience" width="100%" align="center" border="0" cellspacing="0" cellpadding="12">
           <tr>
             <td>
-              <heading>Experience</heading>
+              <heading role="heading" aria-level="2">Experience</heading>
             </td>
           </tr>
         </table>
@@ -689,7 +697,7 @@
         <table id="services" width="100%" align="center" border="0" cellspacing="0" cellpadding="12">
           <tr>
             <td>
-              <heading>Services</heading>
+              <heading role="heading" aria-level="2">Services</heading>
             </td>
           </tr>
         </table>

@@ -12,7 +12,7 @@
 
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="google-site-verification" content="OQmtMY5GhrnjVatCbzH5rQJL4jDdeSMxS32nLE_n9hA" />
   <title>Yicheng Gu</title>
   <link rel="icon" type="image/png" href="images/music.ico">
@@ -162,11 +162,11 @@
   </div>
   <!-- Top Bar End -->
 
-  <table width="960" border="0" align="center" cellspacing="0" cellpadding="0">
+  <table class="page" border="0" align="center" cellspacing="0" cellpadding="0">
     <tr>
       <td>
         <!-- Intro Begin -->
-        <table width="100%" align="left" border="0" cellspacing="0" cellpadding="12" style="table-layout:fixed;">
+        <table class="intro" width="100%" align="left" border="0" cellspacing="0" cellpadding="12" style="table-layout:fixed;">
           <colgroup>
             <col span="1" style="width: 22%;">
             <col span="1" style="width: 78%;">
@@ -177,20 +177,20 @@
             </td>
             <td valign="middle">
               <p align="left">
-                <name>Yicheng Gu (she / her)</name>
+                <name role="heading" aria-level="1">Yicheng Gu (she / her)</name>
               </p>
               <p class="flagline">
-                <img src="images/finland-pride.png" alt=""> Love Finland&nbsp;&nbsp;&nbsp;
-                <img src="images/kanagawa-pride.jpg" alt=""> Love Japan&nbsp;&nbsp;&nbsp;
-                <img src="images/pride.png" alt=""> Support Sexual Minorities
+                <span><img src="images/finland-pride.png" alt=""> Love Finland</span>
+                <span><img src="images/kanagawa-pride.jpg" alt=""> Love Japan</span>
+                <span><img src="images/pride.png" alt=""> Support Sexual Minorities</span>
               </p>
               <p>
                 Research Scientist &amp; Artist, Spellbrush<br>
-                Office: Akihabara, Tokyo, Japan&nbsp;&nbsp;|&nbsp;&nbsp;San Francisco, California, USA<br>
-                Remote Working From: Otakaari 1, Espoo, Finland&nbsp;&nbsp;👈 Currently Here!
+                Office: Akihabara, Tokyo, Japan<span class="separator">&nbsp;&nbsp;|&nbsp;&nbsp;</span><span>San Francisco, California, USA</span><br>
+                Remote Working From: Otakaari 1, Espoo, Finland&nbsp;&nbsp;<span class="here">👈 Currently Here!</span>
               </p>
               <p align="left">
-                Email: <span>yicheng.gu@aalto.fi</span>&nbsp;&nbsp;|&nbsp;&nbsp;<span>yichenggu@sizigistudios.com</span>
+                Email: <span>yicheng.gu@aalto.fi</span><span class="separator">&nbsp;&nbsp;|&nbsp;&nbsp;</span><span>yichenggu@sizigistudios.com</span>
               </p>
               <p align="left" class="links">
                 <a href="resume/resume_EN.pdf"><svg><use href="#icon-cv"></use></svg>Curriculum Vitae</a>
@@ -215,7 +215,7 @@
         <table id="about" width="100%" align="center" border="0" cellspacing="0" cellpadding="12">
           <tr>
             <td>
-              <heading>About Me</heading>
+              <heading role="heading" aria-level="2">About Me</heading>
             </td>
           </tr>
         </table>
@@ -252,7 +252,7 @@
         <table id="milestones" width="100%" align="center" border="0" cellspacing="0" cellpadding="12">
           <tr>
             <td>
-              <heading>Milestones</heading>
+              <heading role="heading" aria-level="2">Milestones</heading>
             </td>
           </tr>
         </table>
@@ -261,6 +261,14 @@
             <col span="1" style="width: 23%;">
             <col span="1" style="width: 77%;">
           </colgroup>
+          <tr>
+            <td valign="center">
+              2026/12
+            </td>
+            <td valign="center">
+              Our <a href="https://arxiv.org/abs/2609.33757">YuE2 paper</a> was accepted at ICLR 2027.
+            </td>
+          </tr>
           <tr>
             <td valign="center">
               2026/09
@@ -430,7 +438,7 @@
         <table id="education" width="100%" align="center" border="0" cellspacing="0" cellpadding="12">
           <tr>
             <td>
-              <heading>Education</heading>
+              <heading role="heading" aria-level="2">Education</heading>
             </td>
           </tr>
         </table>

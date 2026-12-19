@@ -10,8 +10,29 @@
 
 All pages share `style.css` and `site.js`. The design is based on [Jon Barron's template](https://jonbarron.info/).
 
-The citation counts on the Researcher page are kept in `citations.json` on the `scholar-stats` branch, which the
-citation badges display. Once a day the workflow in `.github/workflows/scholar-citations.yml` asks Google Scholar for
-them. Scholar turns away most of GitHub's machines, so the counts are also refreshed whenever the site is updated: run
-`.github/scripts/update_citations.py` on `citations.json` in a checkout of the `scholar-stats` branch, then commit and
-push it.
+## Publication updates
+
+When a decision is confirmed, update the paper's section, tag and venue in `researcher.html`.
+Add the acceptance to the homepage milestones under the decision month. Keep earlier release
+milestones, author credits and paper links intact. Refresh the affected dates in `sitemap.xml`.
+
+After a CV or publication change, GitHub Actions compares titles, arXiv IDs, sections and status
+labels with the linked PDF. It also flags citation figures dated earlier than the CV revision.
+The check leaves the PDF unchanged. To run it locally with Beautiful Soup 4 and pypdf installed,
+use `python3 .github/scripts/check_publications.py`.
+
+## Citation updates
+
+The Researcher page reads the citation counts and their last successful check date from
+`citations.json` on the `scholar-stats` branch. The daily workflow in
+`.github/workflows/scholar-citations.yml` keeps the last good snapshot and reports a failed run if
+Google Scholar refuses the request or the data cannot be verified. The date `checked` advances
+after every successful read. The date `updated` advances only when counts change.
+
+Run the offline checks with `python3 -B -m unittest discover -s .github/scripts`.
+To refresh citations with a site update, run the following from the site checkout with the path to
+the data checkout, then publish the resulting change on `scholar-stats`.
+
+```sh
+python3 .github/scripts/update_citations.py /path/to/scholar-stats/citations.json
+```
